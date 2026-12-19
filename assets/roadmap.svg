@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
+  <title id="title">Data analyst learning roadmap</title>
+  <desc id="desc">A five-step roadmap from Excel through portfolio projects.</desc>
+  <rect x="2" y="2" width="996" height="186" rx="20" fill="#081521" stroke="#1b4658" stroke-width="2"/>
+  <path d="M118 83H880" stroke="#24566b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M118 83H880" stroke="#00d9d0" stroke-width="3" stroke-dasharray="18 18">
+    <animate attributeName="stroke-dashoffset" from="72" to="0" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g transform="translate(118 83)">
+      <circle r="23" fill="#12394a" stroke="#56f0b5" stroke-width="3"/>
+      <text y="6" fill="#f3fbff" font-size="16" font-weight="700">1</text>
+      <text y="53" fill="#f3fbff" font-size="16" font-weight="700">Excel</text>
+      <text y="75" fill="#9bb9c7" font-size="12">Formulas &amp; pivots</text>
+    </g>
+    <g transform="translate(309 83)">
+      <circle r="23" fill="#12394a" stroke="#00d9d0" stroke-width="3"/>
+      <text y="6" fill="#f3fbff" font-size="16" font-weight="700">2</text>
+      <text y="53" fill="#f3fbff" font-size="16" font-weight="700">SQL</text>
+      <text y="75" fill="#9bb9c7" font-size="12">Queries &amp; joins</text>
+    </g>
+    <g transform="translate(500 83)">
+      <circle r="23" fill="#12394a" stroke="#00d9d0" stroke-width="3"/>
+      <text y="6" fill="#f3fbff" font-size="16" font-weight="700">3</text>
+      <text y="53" fill="#f3fbff" font-size="16" font-weight="700">Python</text>
+      <text y="75" fill="#9bb9c7" font-size="12">Pandas &amp; EDA</text>
+    </g>
+    <g transform="translate(691 83)">
+      <circle r="23" fill="#12394a" stroke="#00d9d0" stroke-width="3"/>
+      <text y="6" fill="#f3fbff" font-size="16" font-weight="700">4</text>
+      <text y="53" fill="#f3fbff" font-size="16" font-weight="700">Power BI</text>
+      <text y="75" fill="#9bb9c7" font-size="12">Reports &amp; DAX</text>
+    </g>
+    <g transform="translate(882 83)">
+      <circle r="23" fill="#12394a" stroke="#56f0b5" stroke-width="3"/>
+      <text y="6" fill="#f3fbff" font-size="16" font-weight="700">5</text>
+      <text y="53" fill="#f3fbff" font-size="16" font-weight="700">Portfolio</text>
+      <text y="75" fill="#9bb9c7" font-size="12">Projects &amp; résumé</text>
+    </g>
+  </g>
+</svg>

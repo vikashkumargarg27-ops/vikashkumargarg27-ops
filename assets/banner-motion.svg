@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Vikas Kumar Garg — Aspiring Data Analyst</title>
+  <desc id="desc">Animated data-themed banner with a moving chart line and glowing accents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081521"/>
+      <stop offset="1" stop-color="#12394a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff">
+        <animate attributeName="stop-color" values="#00e5ff;#56f0b5;#00e5ff" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#56f0b5"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#9bd6e8" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="1050" cy="72" r="52" fill="#00e5ff" opacity=".08">
+    <animate attributeName="r" values="44;60;44" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".04;.14;.04" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="76" y="106" fill="#9bb9c7" font-size="21" letter-spacing="4">DATA ANALYST · IIT PATNA</text>
+    <text x="72" y="174" fill="#f3fbff" font-size="55" font-weight="700">Vikas Kumar Garg</text>
+    <text x="76" y="218" fill="#c6d9e2" font-size="23">Turning raw data into business decisions</text>
+    <text x="76" y="268" fill="#59e5ed" font-size="17" letter-spacing="2">EXCEL / SQL / PYTHON / POWER BI</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M760 247 L825 206 L878 222 L946 154 L1000 173 L1083 102 L1142 119" stroke="#183e50" stroke-width="14"/>
+    <path d="M760 247 L825 206 L878 222 L946 154 L1000 173 L1083 102 L1142 119" stroke="url(#accent)" stroke-width="5" stroke-dasharray="520" stroke-dashoffset="520">
+      <animate attributeName="stroke-dashoffset" from="520" to="0" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#56f0b5">
+    <circle cx="825" cy="206" r="6"/>
+    <circle cx="946" cy="154" r="6"/>
+    <circle cx="1083" cy="102" r="6"/>
+  </g>
+  <path d="M42 18h1116a24 24 0 0 1 24 24" fill="none" stroke="#56f0b5" stroke-opacity=".35" stroke-width="2"/>
+</svg>

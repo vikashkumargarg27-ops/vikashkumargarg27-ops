@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48" role="img" aria-label="Decorative data pulse divider">
+  <path d="M0 25h390l18-1 14-14 17 29 18-21 13 7h178l18-1 14-14 17 29 18-21 13 7h482" fill="none" stroke="#00bcd4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 25h390l18-1 14-14 17 29 18-21 13 7h178l18-1 14-14 17 29 18-21 13 7h482" fill="none" stroke="#56f0b5" stroke-width="2" stroke-dasharray="22 1178">
+    <animate attributeName="stroke-dashoffset" from="1200" to="0" dur="5s" repeatCount="indefinite"/>
+  </path>
+</svg>

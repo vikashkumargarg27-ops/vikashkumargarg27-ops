@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+  <title id="title">Profile overview</title>
+  <desc id="desc">Three cards describing education, current role, and career goal.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102b3b"/>
+      <stop offset="1" stop-color="#0b1c29"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="996" height="216" rx="20" fill="#081521" stroke="#1b4658" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(20 20)">
+      <rect width="300" height="180" rx="16" fill="url(#panel)" stroke="#1d5365"/>
+      <text x="22" y="42" fill="#56f0b5" font-size="15" font-weight="700" letter-spacing="2">EDUCATION</text>
+      <text x="22" y="83" fill="#f3fbff" font-size="21" font-weight="700">IIT Patna</text>
+      <text x="22" y="116" fill="#bfd2dc" font-size="16">BS Computer Science</text>
+      <text x="22" y="141" fill="#bfd2dc" font-size="16">&amp; Data Analytics</text>
+    </g>
+    <g transform="translate(350 20)">
+      <rect width="300" height="180" rx="16" fill="url(#panel)" stroke="#1d5365"/>
+      <text x="22" y="42" fill="#56f0b5" font-size="15" font-weight="700" letter-spacing="2">CURRENT ROLE</text>
+      <text x="22" y="83" fill="#f3fbff" font-size="21" font-weight="700">Cell Head</text>
+      <text x="22" y="116" fill="#bfd2dc" font-size="16">Training &amp; Placement</text>
+      <text x="22" y="141" fill="#bfd2dc" font-size="16">Cell, IIT Patna</text>
+    </g>
+    <g transform="translate(680 20)">
+      <rect width="300" height="180" rx="16" fill="url(#panel)" stroke="#1d5365"/>
+      <text x="22" y="42" fill="#56f0b5" font-size="15" font-weight="700" letter-spacing="2">CAREER GOAL</text>
+      <text x="22" y="83" fill="#f3fbff" font-size="21" font-weight="700">Data Analyst</text>
+      <text x="22" y="116" fill="#bfd2dc" font-size="16">Seeking internship</text>
+      <text x="22" y="141" fill="#bfd2dc" font-size="16">opportunities · Summer 2027</text>
+    </g>
+  </g>
+</svg>
